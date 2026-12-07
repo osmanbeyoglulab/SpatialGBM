@@ -264,7 +264,8 @@ p_tfa <- ggplot(tfa_long, aes(x = sample, y = tf_gene)) +
     name = "TF\nActivity\nMoran's I",
     colors = brewer.pal(n = 9, name = "Oranges")[1:8],
     values = scales::rescale(seq(0.8, 1, length.out = 8)),
-    limits = c(0.8, 1), 
+    # limits = c(0.8, 1),
+    limits = c(0.875, 1),
     na.value = "white"
   ) +
   theme(
@@ -327,7 +328,7 @@ combined_plot <- p_tfa + p_mrna +
   theme(legend.position = "right")
 
 print(combined_plot)
-my_save_pdf(combined_plot, 'plots_manuscript/ravi_moran_tf_heatmap1.pdf', width = 9, height = 6)
+my_save_pdf(combined_plot, 'plots_manuscript/ravi_moran_tf_heatmap2.pdf', width = 9, height = 6)
 
 # ========== ========== ========== ==========
 
